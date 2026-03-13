@@ -10,6 +10,7 @@
 
 <br/>
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kotlabhupalreddy)
 [![GitHub](https://img.shields.io/badge/GitHub-bhupal2027-0f172a?style=flat-square&logo=github&logoColor=white&labelColor=1e293b)](https://github.com/bhupal2027)
 [![Status](https://img.shields.io/badge/●%20Open%20to%20Work-22c55e?style=flat-square&labelColor=1e293b)](https://github.com/bhupal2027)
 [![Views](https://komarev.com/ghpvc/?username=bhupal2027&style=flat-square&color=3b82f6&label=PROFILE+VIEWS&labelColor=0f172a)](https://github.com/bhupal2027)
